@@ -226,7 +226,7 @@ Keep updating...
 52. 2025-USENIX：[Approximation Enforced Execution of Untrusted Linux Kernel Extensions](https://www.usenix.org/conference/usenixsecurity25/presentation/sun-hao)
 53. 2025-USENIX：[EKC: A Portable and Extensible Kernel Compartment for De-Privileging Commodity OS](https://www.usenix.org/conference/usenixsecurity25/presentation/yan-jiaqin)
 54. 2025-NDSS：[BULKHEAD: Secure, Scalable, and Efficient Kernel Compartmentalization with PKS](https://www.ndss-symposium.org/ndss-paper/bulkhead-secure-scalable-and-efficient-kernel-compartmentalization-with-pks/)
-55. 2025-NDSS：[VulShield: Protecting Vulnerable Code Before Deploying Patches](VulShield: Protecting Vulnerable Code Before Deploying Patches)
+55. 2025-NDSS：[VulShield: Protecting Vulnerable Code Before Deploying Patches](https://www.ndss-symposium.org/wp-content/uploads/2025-298-paper.pdf)
 56. 2025-S&P：[IUBIK: Isolating User Bytes in Commodity Operating System Kernels via Memory Tagging Extensions](https://cs.brown.edu/people/vpk/papers/iubik.sp25.pdf)
 57. 2025-CCS：[Tide: An Efficient Kernel-level Isolation Execution Environment on AArch64 via Dynamically Adjusting Output Address Size](https://zhexwang.github.io/papers/tide.pdf)
 58. 2026-S&P: [PORTGPT: Towards Automated Backporting Using Large Language Models](https://arxiv.org/pdf/2510.22396)
